@@ -19,7 +19,9 @@
 globalThis.Renderer = function () {
 	this.wrapperTag = "div";
 	this.baseUrl = "";
-	this.baseMediaUrls = {};
+	this.baseMediaUrls = {
+		img: "https://githubusercontent.com",
+	};
 
 	if (globalThis.DEPLOYED_IMG_ROOT) {
 		this.baseMediaUrls["img"] = globalThis.DEPLOYED_IMG_ROOT;
