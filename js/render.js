@@ -19,8 +19,9 @@
 globalThis.Renderer = function () {
 	this.wrapperTag = "div";
 	this.baseUrl = "";
-	this.baseMediaUrls = {
-		img: "https://githubusercontent.com",
+		this.baseMediaUrls = {
+		img: "https://githubusercontent.com"
+			+ "5etools-mirror-2/5etools-img/main/",
 	};
 
 	if (globalThis.DEPLOYED_IMG_ROOT) {
