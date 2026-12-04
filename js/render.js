@@ -20,10 +20,17 @@ globalThis.Renderer = function () {
 	this.wrapperTag = "div";
 	this.baseUrl = "";
 		this.baseMediaUrls = {
-		img: "https://githubusercontent.com"
-			+ "5etools-mirror-2/5etools-img/main/",
+			this.baseMediaUrls = {
+		img: [
+			"https:",
+			"",
+			"raw.githubusercontent.com",
+			"5etools-mirror-2",
+			"5etools-img",
+			"main",
+			"",
+		].join("/"),
 	};
-
 	if (globalThis.DEPLOYED_IMG_ROOT) {
 		this.baseMediaUrls["img"] = globalThis.DEPLOYED_IMG_ROOT;
 	}
