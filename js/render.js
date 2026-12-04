@@ -19,8 +19,7 @@
 globalThis.Renderer = function () {
 	this.wrapperTag = "div";
 	this.baseUrl = "";
-		this.baseMediaUrls = {
-			this.baseMediaUrls = {
+	this.baseMediaUrls = {
 		img: [
 			"https:",
 			"",
@@ -31,9 +30,11 @@ globalThis.Renderer = function () {
 			"",
 		].join("/"),
 	};
+
 	if (globalThis.DEPLOYED_IMG_ROOT) {
 		this.baseMediaUrls["img"] = globalThis.DEPLOYED_IMG_ROOT;
 	}
+
 
 	this._lazyImages = false;
 	this._subVariant = false;
